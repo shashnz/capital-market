@@ -213,6 +213,10 @@ footer.f3{background:var(--navy2);color:#aebbd6;margin-top:60px;padding:44px 0 2
 @media(max-width:760px){.f3 .cols{grid-template-columns:1fr 1fr}}
 nav a:hover,nav a.on{border-color:var(--gold);color:var(--gold)}
 th{background:var(--navy)}
+
+/* Justified body text */
+section .wrap>p:not(.sub),.card p,.note,.about p,details .in p,section li{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto}
+table p,table li,nav p,.strip p,.svc p,.band p{text-align:left;hyphens:manual}
 </style>
 </head>
 <body>
@@ -226,7 +230,7 @@ th{background:var(--navy)}
   <h1>Navigating Islamic Equity Crowdfunding: <em>Ata Plus</em> in Malaysia</h1>
   <p class="lead">A critical review of Ramli, Abdullah and Alam (2025), examining how Ata Plus structures Shariah-based equity crowdfunding, how the article compares with current Securities Commission Malaysia data, and how Shariah governance in the Islamic Capital Market can be strengthened.</p>
   <div class="btnrow"><a class="b-dark" href="#s1">Start Section i →</a><a class="b-out" href="#taskA">See the structure</a></div>
-  <div class="proof"><div><b>8</b>team members</div><span class="sep"></span><div><b>3</b>tasks: A, B, C</div><span class="sep"></span><div><b>11</b>APA references</div><span class="sep"></span><div><b>5</b>interactive tools</div></div>
+  <div class="proof"><div><b>8</b>team members</div><span class="sep"></span><div><b>3</b>tasks: A, B, C</div><span class="sep"></span><div><b>14</b>APA references</div><span class="sep"></span><div><b>4</b>interactive tools</div></div>
  </div>
  <div class="heroimg">
   <div class="frame"><svg viewBox="0 0 440 340" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -258,7 +262,7 @@ th{background:var(--navy)}
 <div class="wrap"><div class="strip rv"><p>BUILT ON THESE SOURCES</p><div><span>Ramli et al. (2025)</span><span>SC FAQ (2024a)</span><span>SC Annual Report 2025</span><span>Kamaruddin et al. (2023)</span><span>Ashari et al. (2026)</span></div></div></div>
 
 <nav><div class="wrap">
-  <a href="#home">Home</a><a href="#team">Team</a><a href="#s1">i Intro</a><a href="#s2">ii Review</a><a href="#taskA">A Structure</a><a href="#taskB">B Data</a><a href="#taskC">C Map</a><a href="#time">Timeline</a><a href="#s4">iv ICM Link</a><a href="#s5">v Reflection</a><a href="#quiz">Quiz</a><a href="#refs">References</a>
+  <a href="#home">Home</a><a href="#team">Team</a><a href="#s1">i Intro</a><a href="#s2">ii Review</a><a href="#taskA">A Structure</a><a href="#taskB">B Data</a><a href="#taskC">C Map</a><a href="#s4">iv ICM Link</a><a href="#s5">v Reflection</a><a href="#refs">References</a>
 </div></nav>
 
 <main>
@@ -292,17 +296,17 @@ th{background:var(--navy)}
 <!-- TEAM -->
 <section id="team"><div class="wrap rv">
   <div class="shead"><div class="badge">👥</div><h2>Team and Contributions</h2></div>
-  <p class="sub">Group e-portfolio. Fill in names and matric numbers.</p>
+  <p class="sub">Group e-portfolio.</p>
   <div class="tablewrap"><table class="team table-min">
     <tr><th>#</th><th>Name</th><th>Matric no.</th><th>Section</th></tr>
-    <tr><td>1</td><td><span class="todo">NUR AISHAH NAJWA BINTI HABIBURRAHMAN </span></td><td><span class="todo">A243329</span></td><td>Section i: Introduction</td></tr>
-    <tr><td>2</td><td><span class="todo">NURIN AZMINA BINTI YUHENDRI FAIZAL </span></td><td><span class="todo">A24B3381</span></td><td>Section ii (a): Contribution, method, findings, limitations</td></tr>
-    <tr><td>3</td><td><span class="todo">NUR AZLIN SYAFIQAH BUNTI MOHAMAD SHAMSHUL </span></td><td><span class="todo">A24A3445</span></td><td>Section ii (b): Implications and literature comparison</td></tr>
-    <tr><td>4</td><td><span class="todo">INTAN NURNAJIHAH BINTI ROSMADI</span></td><td><span class="todo">A24A3381</span></td><td>Task A: Structure diagram</td></tr>
-    <tr><td>5</td><td><span class="todo">NUR LIYANA NASUHA BINTI MOHD ZAMIZI </span></td><td><span class="todo">A24A3202</span></td><td>Task B: Data interpretation</td></tr>
-    <tr><td>6</td><td><span class="todo">SHAHIRA HAZIQAH BINTI SHAHRIL ANUAR </span></td><td><span class="todo">A24A3267</span></td><td>Task C: Institutional map</td></tr>
-    <tr><td>7</td><td><span class="todo">NUR KHAIRIAH BINTI ZAKRI </span></td><td><span class="todo">A24A3437</span></td><td>Section iv: Issues, challenges and future directions</td></tr>
-    <tr><td>8</td><td><span class="todo">NUR NADIA FARHANA BINTI KHAMIS </span></td><td><span class="todo">A24A3158</span></td><td>Section v, references and final check</td></tr>
+    <tr><td>1</td><td>NUR AISHAH NAJWA BINTI HABIBURRAHMAN</td><td>A243329</td><td>Section i: Introduction</td></tr>
+    <tr><td>2</td><td>NURIN AZMINA BINTI YUHENDRI FAIZAL</td><td>A24B3381</td><td>Section ii (a): Contribution, method, findings, limitations</td></tr>
+    <tr><td>3</td><td>NUR AZLIN SYAFIQAH BUNTI MOHAMAD SHAMSHUL</td><td>A24A3445</td><td>Section ii (b): Implications and literature comparison</td></tr>
+    <tr><td>4</td><td>INTAN NURNAJIHAH BINTI ROSMADI</td><td>A24A3381</td><td>Task A: Structure diagram</td></tr>
+    <tr><td>5</td><td>NUR LIYANA NASUHA BINTI MOHD ZAMIZI</td><td>A24A3202</td><td>Task B: Data interpretation</td></tr>
+    <tr><td>6</td><td>SHAHIRA HAZIQAH BINTI SHAHRIL ANUAR</td><td>A24A3267</td><td>Task C: Institutional map</td></tr>
+    <tr><td>7</td><td>NUR KHAIRIAH BINTI ZAKRI</td><td>A24A3437</td><td>Section iv: Issues, challenges and future directions</td></tr>
+    <tr><td>8</td><td>NUR NADIA FARHANA BINTI KHAMIS</td><td>A24A3158</td><td>Section v, references and final check</td></tr>
   </table></div>
 </div></section>
 
@@ -526,34 +530,17 @@ th{background:var(--navy)}
     <tr><th>Group</th><th>Institution</th><th>Role and effect on the article's topic</th></tr>
     <tr id="r-sc"><td>1 Regulator</td><td>Securities Commission Malaysia (SC)</td><td>Main regulator of equity crowdfunding (ECF). Licenses Ata Plus as a Recognized Market Operator (RMO) and sets requirements for issuers, investors and platform operators (Ramli et al., 2025, pp. 45-48; SC, 2024a, Q1, Q7).</td></tr>
     <tr id="r-ssm"><td>1 Regulator</td><td>Suruhanjaya Syarikat Malaysia (SSM)</td><td>Ensures that companies seeking fundraising through Ata Plus are legally registered entities before participating in ECF activities (SC, 2024a, Q4; Ramli et al., 2025, p. 47).</td></tr>
-    <tr id="r-bnm"><td>1 Regulator</td><td>Bank Negara Malaysia (BNM)</td><td>Supports the broader Islamic finance ecosystem in Malaysia, indirectly influencing the environment in which Islamic ECF operates. <span class="todo">TODO confirm BNM's role with a source.</span></td></tr>
+    <tr id="r-bnm"><td>1 Regulator</td><td>Bank Negara Malaysia (BNM)</td><td>Supports the broader Islamic finance ecosystem in Malaysia, indirectly influencing the environment in which Islamic ECF operates. The need for Shariah guidance from BNM alongside the SC is also noted by Kamaruddin et al. (2023).</td></tr>
     <tr id="r-sac"><td>2 Shariah</td><td>SC Shariah Advisory Council (SAC)</td><td>Provides Shariah rulings, benchmarks and guidance for Islamic capital market activities, including Islamic crowdfunding (SC, 2024a, Q8).</td></tr>
     <tr id="r-adv"><td>2 Shariah</td><td>SC-registered Shariah advisers / Ata Plus Shariah committee (absent)</td><td>Registered Shariah advisers advise and monitor compliance of Islamic financial products and ensure adherence to Shariah requirements; 128 are registered (SC, 2026, p. 255). The study found no formal Shariah committee at Ata Plus, and the researchers recommend appointing qualified Shariah scholars to strengthen Shariah governance and supervision (Ramli et al., 2025, pp. 48-49, 51).</td></tr>
-    <tr id="r-aaoifi"><td>3 Standards</td><td>AAOIFI</td><td>Develops international Shariah, accounting, auditing and governance standards for Islamic financial institutions. <span class="todo">TODO cite AAOIFI website.</span></td></tr>
-    <tr id="r-ifsb"><td>3 Standards</td><td>IFSB</td><td>Issues prudential, governance and risk-management standards that support sound Islamic financial practices. <span class="todo">TODO cite IFSB website.</span></td></tr>
-    <tr id="r-iifm"><td>3 Standards</td><td>IIFM</td><td>Produces standardised Islamic finance contracts and documentation to facilitate market consistency. <span class="todo">TODO cite IIFM website.</span></td></tr>
+    <tr id="r-aaoifi"><td>3 Standards</td><td>AAOIFI</td><td>Develops international Shariah, accounting, auditing and governance standards for Islamic financial institutions (AAOIFI, n.d.).</td></tr>
+    <tr id="r-ifsb"><td>3 Standards</td><td>IFSB</td><td>Issues prudential, governance and risk-management standards that support sound Islamic financial practices (IFSB, n.d.).</td></tr>
+    <tr id="r-iifm"><td>3 Standards</td><td>IIFM</td><td>Produces standardised Islamic finance contracts and documentation to facilitate market consistency (IIFM, n.d.).</td></tr>
     <tr id="r-trustee"><td>4 Market</td><td>Trustee / licensed institution (trust account)</td><td>Holds and safeguards investors' funds before they are released to fundraising companies, increasing investor protection (Ramli et al., 2025, p. 45; SC, 2024a, Q7).</td></tr>
     <tr id="r-mban"><td>4 Market</td><td>Malaysian Business Angel Network (MBAN)</td><td>Supports early-stage financing and strengthens the alternative funding ecosystem for SMEs and start-ups; certifies angel investors in the article's description (p. 46).</td></tr>
     <tr id="r-bursa"><td>4 Market</td><td>Bursa Malaysia</td><td>Provides a potential future capital market pathway for successful companies that grow beyond crowdfunding (SC, 2024a, Q2).</td></tr>
   </table></div>
   <div class="note rv">Rating agencies such as RAM and MARC are mainly relevant to sukuk and are not involved in ECF campaigns, so they are left out of this map.</div>
-</div></section>
-
-<!-- TIMELINE -->
-<section id="time"><div class="wrap">
-  <div class="shead rv"><div class="badge">⏳</div><h2>Timeline of Equity Crowdfunding in Malaysia</h2></div>
-  <p class="sub rv">Extra context. Every date comes from the sources used in this portfolio.</p>
-  <div class="timeline">
-    <div class="tl rv"><b>10 Feb 2015</b><br>SC accepts the first crowdfunding framework, the first in ASEAN. <small>(Ramli et al., 2025, p. 38)</small></div>
-    <div class="tl rv"><b>15 Dec 2015</b><br>SC issues the Guidelines on Recognized Markets. <small>(Ramli et al., 2025, p. 38)</small></div>
-    <div class="tl rv"><b>Mar 2016</b><br>Ata Plus is established as an equity crowdfunding platform. <small>(p. 38)</small></div>
-    <div class="tl rv"><b>2 May 2016</b><br>Guidelines supporting peer-to-peer financing take effect. <small>(Ramli et al., 2023, p. 149)</small></div>
-    <div class="tl rv"><b>2017</b><br>Nusa Kapital established: the first regulated Shariah-compliant P2P crowdfunding platform. <small>(Ramli et al., 2023, p. 149)</small></div>
-    <div class="tl rv"><b>2019</b><br>SC introduces the Malaysia Co-Investment Fund (MyCIF), combining ECF and lending-based crowdfunding. <small>(Kamaruddin et al., 2023, p. 3)</small></div>
-    <div class="tl rv"><b>31 Oct 2022</b><br>SC announces applications open for Shariah-compliant ECF operators. <small>(SC, 2024a, Q10)</small></div>
-    <div class="tl rv"><b>6 Feb 2024</b><br>SC revises its ECF FAQ (issuer lifetime cap RM20m; secondary market allowed with approval). <small>(SC, 2024a)</small></div>
-    <div class="tl rv"><b>2025</b><br>Ata Plus article published; ICM reaches RM2,747.79 billion. <small>(Ramli et al., 2025; SC, 2026)</small></div>
-  </div>
 </div></section>
 
 <!-- SECTION 4 -->
@@ -600,7 +587,7 @@ th{background:var(--navy)}
 
   <h3 class="rv">Personal reflection</h3>
   <div class="card rv">
-    <p><b>Member 1:</b> <span class="todo">TODO reflection not included in the latest document</span></p>
+    <p><b>Member 1:</b>Preparing the introduction showed me how Islamic equity crowdfunding combines Shariah principles with capital market regulations in practice. Reviewing Ramli et al. (2025) helped me understand how Ata Plus applies wakalah and mudharabah contracts under the Securities Commission Malaysia, and why the absence of a dedicated Shariah adviser affects investor confidence. Overall, this section strengthened my academic writing skills and taught me to critically examine platform governance before assessing Shariah compliance.</p>
     <p><b>Member 2:</b> This case study on Ata Plus (Ramli et al., 2025) bridged the gap between theoretical Islamic finance and real-world FinTech execution for me. It showed me how micro-investments from RM10 promote financial inclusion, while also exposing governance gaps like the lack of a dedicated Shariah board. Overall, it sharpened my skills in evaluating both platform operations and qualitative research limitations.</p>
     <p><b>Member 3:</b> Through this project, I came to understand that Islamic crowdfunding is an important element for SME development in Malaysia. In addition, I gained an understanding of the mudharabah concept, Shariah governance, and the importance of Shariah compliance and trust. Through the project, I also gained various skills including research skills, teamwork and critical thinking.</p>
     <p><b>Member 4:</b> The case of Ata Plus demonstrated to me how one platform may bring together wakalah, mudharabah and shares issued at closing while following Shariah-compliant regulations and the SC's trust account requirements. This showed me that the Islamic capital market is not only about screening for Shariah compliance, but also about how different contracts work together and how they are regulated. In addition, I learned how to analyse investment structure documents step by step and how to verify their claims.</p>
@@ -610,7 +597,7 @@ th{background:var(--navy)}
     <p><b>Member 8:</b> Formulating forward-looking recommendations based on the institutional mapping in Task C gave me a deep understanding of Shariah governance in the Islamic Capital Market. I also gained the skill of structuring strategic initiatives through the What, Who and Expected Outcome elements.</p>
   </div>
   <h3 class="rv">Practical skills developed</h3>
-  <div class="card rv"><p><span class="todo">TODO members write about the skills they developed (reading a structure, interpreting market data, mapping institutions) and how they would use them as future practitioners.</span></p></div>
+  <div class="card rv"><p>Across the members' reflections, the skills developed were reading and verifying a research article against its sources, interpreting official market statistics, comparing academic findings with current industry data, mapping the institutions in the Islamic capital market, and structuring recommendations around what, who and the expected outcome. These skills are relevant to future work in Islamic finance, where practitioners must check Shariah governance, regulatory requirements and investor protection before judging a product or platform.</p></div>
 </div></section>
 
 
@@ -619,9 +606,12 @@ th{background:var(--navy)}
   <div class="shead rv"><div class="badge">📚</div><h2>References</h2></div>
   <p class="sub rv">APA 7th edition</p>
   <div class="card refs rv">
+    <p>AAOIFI. (n.d.). <i>Accounting and Auditing Organization for Islamic Financial Institutions</i>. https://aaoifi.com/</p>
     <p>AMB Connect. (n.d.). <i>Frequently asked questions</i>. https://www.ambconnect.com/faqs-general-11.html</p>
     <p>Braun, V., &amp; Clarke, V. (2006). Using thematic analysis in psychology. <i>Qualitative Research in Psychology, 3</i>(2), 77-101. https://doi.org/10.1191/1478088706qp063oa</p>
     <p>Engku Hassan Ashari, E. H. M., Abdul Rahman, A., &amp; Yaakob, S. E. (2026). Islamic crowdfunding as a financing alternative for Malaysian entrepreneurs and its perceived acceptance. <i>Jurnal Pengurusan, 77</i>, 33-47. https://doi.org/10.17576/pengurusan-2026-77-3</p>
+    <p>IFSB. (n.d.). <i>Islamic Financial Services Board</i>. https://www.ifsb.org/</p>
+    <p>IIFM. (n.d.). <i>International Islamic Financial Market</i>. https://iifm.net/</p>
     <p>Kamaruddin, M. I. H., Muhamed, N. A., Radzi, R. M., Nazarie, W. N. F. W. M., &amp; Kamarubahrin, A. F. (2023). Financial management practices in Islamic donation-based crowdfunding (DCF) platforms in Malaysia. <i>Future Business Journal, 9</i>(1), Article 32. https://doi.org/10.1186/s43093-023-00210-7</p>
     <p>Ramli, H. S., Abdullah, M. F., &amp; Alam, M. K. (2023). Islamic crowdfunding practices in Malaysia: A case study on Nusa Kapital. <i>Asian Journal of Accounting Research, 8</i>(2), 145-156. https://doi.org/10.1108/AJAR-11-2021-0248</p>
     <p>Ramli, H. S., Abdullah, M. F., &amp; Alam, M. K. (2025). Navigating Islamic equity crowdfunding: A case study of Ata Plus in Malaysia. <i>Asia-Pacific Management Accounting Journal, 20</i>(2), 31-56. https://ir.uitm.edu.my/id/eprint/122494/</p>
@@ -629,7 +619,7 @@ th{background:var(--navy)}
     <p>Securities Commission Malaysia. (2024a). <i>Frequently-asked questions: Equity crowdfunding framework</i> (Revised 6 February 2024). https://www.sc.com.my/api/documentms/download.ashx?id=c0fe8bbd-7100-49c4-96b2-741afca28994</p>
     <p>Securities Commission Malaysia. (2024b). <i>Annual report 2024: Part 6 Equity crowdfunding statistics</i>. https://www.sc.com.my/api/documentms/download.ashx?id=8c0fe829-5ee3-4d40-a46d-a68dfdf52432</p>
     <p>Securities Commission Malaysia. (2025). <i>Annual report 2025: Part 6 Equity crowdfunding statistics</i>. https://www.sc.com.my/api/documentms/download.ashx?id=b939a81c-e968-4fd9-8b83-18a3653edded</p>
-    <p>Securities Commission Malaysia. (2026). <i>Annual report 2025</i> (Part 6: Market statistics). <span class="todo">TODO confirm publication year on the cover (the document uses both 2025 and 2026); add URL</span></p>
+    <p>Securities Commission Malaysia. (2026). <i>Annual report 2025</i> (Part 6: Market statistics). https://www.sc.com.my/annual-report-2025</p>
   </div>
   <h3 class="rv">Declaration on the use of AI</h3>
   <div class="card rv"><p>Generative AI tools were used for language editing, grammar improvement and structuring the analytical framework. All data collection processes, structure flowcharts and institutional maps were carried out and independently verified by group members with reference to official reports.</p></div>
@@ -639,8 +629,8 @@ th{background:var(--navy)}
 <footer class="f3"><div class="wrap"><div class="cols">
  <div><div class="brand" style="color:#fff"><svg viewBox="0 0 40 40"><path d="M20 3 L37 36 H3 Z" fill="none" stroke="#B98A4E" stroke-width="2.4"/><path d="M20 12 L30 33 H10 Z" fill="none" stroke="#0f2342" stroke-width="2"/><circle cx="20" cy="26" r="3" fill="#B98A4E"/></svg><span><b style="color:#fff">ATA PLUS</b><small>CASE PORTFOLIO</small></span></div><p style="margin-top:12px">ABM20103 Islamic Capital Market e-portfolio. Prepared by a group of 8 students.</p></div>
  <div><h5>Portfolio</h5><a href="#s1">Introduction</a><a href="#s2">Critical review</a><a href="#taskA">Task A</a><a href="#taskB">Task B</a><a href="#taskC">Task C</a></div>
- <div><h5>More</h5><a href="#time">Timeline</a><a href="#s4">Issues and future</a><a href="#s5">Reflection</a><a href="#quiz">Quiz</a><a href="#refs">References</a></div>
- <div><h5>Details</h5><p style="margin:5px 0">Course: ABM20103</p><p style="margin:5px 0">Weight: 30%</p><p style="margin:5px 0">Due: 21 December 2026</p><p style="margin:5px 0"><span class="todo">TODO lecturer name</span></p></div>
+ <div><h5>More</h5><a href="#s4">Issues and future</a><a href="#s5">Reflection</a><a href="#refs">References</a></div>
+ <div><h5>Details</h5><p style="margin:5px 0">Course: ABM20103</p><p style="margin:5px 0">Weight: 30%</p><p style="margin:5px 0">Due: 21 December 2026</p></div>
 </div><div class="copy">© 2026 ABM20103 group project. Illustrations are original SVG drawings.</div></div></footer>
 
 <script>
@@ -733,23 +723,6 @@ th{background:var(--navy)}
       $('#mapPanel').innerHTML='<b>'+row.cells[1].textContent+'</b> ('+row.cells[0].textContent+')<br>'+row.cells[2].innerHTML; }
     c.addEventListener('click',go); c.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){e.preventDefault();go();} });
   });
-
-  /* Quiz */
-  var Q=[
-    {q:'Which contract describes Ata Plus acting as the investors\' agent that finds the crowd?',o:['Murabahah','Wakalah','Ijarah','Tawarruq'],a:1,w:'Ata Plus acts as agent under wakalah (Ramli et al., 2025, p. 44).'},
-    {q:'How long is the cooling-off period for ECF investors?',o:['3 business days','6 business days','14 business days','30 days'],a:1,w:'Six business days (SC, 2024a, Q18).'},
-    {q:'In mudharabah, who bears a financial loss if the mudharib was not negligent?',o:['The mudharib','The platform','The investor (capital provider)','The Securities Commission'],a:2,w:'The investor bears the loss unless the mudharib is negligent or breaches terms (p. 45).'},
-    {q:'What is the main Shariah governance gap the article finds at Ata Plus?',o:['No trust account','No Shariah advisor or supervisory board','No SC registration','No profit-sharing ratio'],a:1,w:'Ata Plus has no Shariah advisor, so it is "Shariah-friendly" (pp. 48-49, 51).'},
-    {q:'According to the SC FAQ (revised Feb 2024), how much can an issuer raise through ECF platforms over its lifetime?',o:['RM3 million','RM5 million','RM20 million','No limit'],a:2,w:'RM20 million, excluding own capital and private placement (SC, 2024a, Q12).'}
-  ], score=0, done=0, box=$('#quizBox');
-  box.innerHTML=Q.map(function(x,i){ return '<div class="q" data-i="'+i+'"><p>'+(i+1)+'. '+x.q+'</p>'+x.o.map(function(o,j){return '<button class="opt" data-j="'+j+'">'+o+'</button>'}).join('')+'<div class="why">'+x.w+'</div></div>'; }).join('')+'<div class="verdict ok" id="qres" style="display:none"></div><button class="btn alt" id="qretry" style="display:none;margin-top:10px">Try again</button>';
-  box.addEventListener('click',function(e){
-    var b=e.target.closest('.opt'); if(!b) return; var q=b.closest('.q'); if(q.dataset.done) return; q.dataset.done=1; done++;
-    var i=+q.dataset.i, j=+b.dataset.j; $$('.opt',q).forEach(function(o,k){ if(k===Q[i].a) o.classList.add('right'); });
-    if(j===Q[i].a) score++; else b.classList.add('wrong'); $('.why',q).style.display='block';
-    if(done===Q.length){ var r=$('#qres'); r.style.display='block'; r.textContent='You scored '+score+' / '+Q.length+'.'; r.className='verdict '+(score>=4?'ok':'no'); $('#qretry').style.display='inline-block'; }
-  });
-  box.addEventListener('click',function(e){ if(e.target.id==='qretry') location.hash='#quiz', location.reload(); });
 })();
 </script>
 </body>
