@@ -7,7 +7,6 @@
 <script>document.documentElement.classList.add('js')</script>
 <!--
   HOW TO EDIT (GitHub):
-  - Search "TODO" to find what still needs filling in (yellow boxes on the page).
   - To publish with GitHub Pages, rename this file to index.html.
   - All pictures are drawn with SVG/CSS in this file (no copyright images). To add your own photo:
     upload it to the repo and add <img src="photo.jpg" alt="..."> where you want it.
@@ -228,6 +227,11 @@ table p,table li,nav p,.strip p,.svc p,.band p{text-align:left;hyphens:manual}
 .f3 .cols{display:flex;justify-content:center;text-align:center}
 .f3 .brand{justify-content:center}
 .f3 .copy{text-align:center}
+
+/* Uniform justification and Times New Roman 12 pt for content text */
+table:not(.team) td,details.issue .in,details.issue .in li,.ins a,.ins a p,.quote,.quote q,.card li,.note li{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto}
+table:not(.team) td:first-child{hyphens:manual}
+section .wrap>p:not(.sub),.card p,.card li,.note,.note li,.about p,details .in p,details .in li,section li,table:not(.team) td{font-family:"Times New Roman",Times,serif;font-size:12pt;line-height:1.6}
 </style>
 </head>
 <body>
@@ -331,6 +335,16 @@ table p,table li,nav p,.strip p,.svc p,.band p{text-align:left;hyphens:manual}
     <div class="kpi"><b data-count="274.01" data-dec="2" data-pre="RM" data-suf="bn">0</b><span>Islamic AUM, +11.35% year-on-year</span></div>
     <div class="kpi"><b data-count="128" data-dec="0">0</b><span>Registered Shariah advisers (101 in 2024)</span></div>
   </div>
+
+  <h3 class="rv">The selected article</h3>
+  <div class="tablewrap rv"><table class="table-min">
+    <tr><td><b>Title</b></td><td>Navigating Islamic equity crowdfunding: A case study of Ata Plus in Malaysia</td></tr>
+    <tr><td><b>Author(s)</b></td><td>Hasanah Solehah Ramli, Mohd Faruk Abdullah and Md. Kausar Alam (cited as Ramli, H. S., Abdullah, M. F., &amp; Alam, M. K.)</td></tr>
+    <tr><td><b>Publication year</b></td><td>2025</td></tr>
+    <tr><td><b>Journal</b></td><td>Asia-Pacific Management Accounting Journal (APMAJ), volume 20, issue 2, pp. 31-56</td></tr>
+    <tr><td><b>Indexing</b></td><td>Web of Science (Emerging Sources Citation Index, ESCI) and MyCite; also available through Google Scholar (Asia-Pacific Management Accounting Journal, n.d.)</td></tr>
+    <tr><td><b>Access</b></td><td>UiTM Institutional Repository: https://ir.uitm.edu.my/id/eprint/122494/</td></tr>
+  </table></div>
 
   <h3 class="rv">Objective of this review</h3>
   <p class="rv">This e-portfolio critically reviews Ramli et al. (2025) and links its findings to current Islamic Capital Market (ICM) practice. It explains how Ata Plus structures Shariah-based equity crowdfunding (ECF), compares the article's regulatory details with current Securities Commission Malaysia (SC) data, maps the institutions involved, and proposes recommendations to address the gaps identified.</p>
@@ -644,6 +658,7 @@ table p,table li,nav p,.strip p,.svc p,.band p{text-align:left;hyphens:manual}
   <div class="card refs rv">
     <p>AAOIFI. (n.d.). <i>Accounting and Auditing Organization for Islamic Financial Institutions</i>. https://aaoifi.com/</p>
     <p>AMB Connect. (n.d.). <i>Frequently asked questions</i>. https://www.ambconnect.com/faqs-general-11.html</p>
+    <p>Asia-Pacific Management Accounting Journal. (n.d.). <i>About the journal</i>. https://journal.uitm.edu.my/ojs/index.php/APMAJ</p>
     <p>Braun, V., &amp; Clarke, V. (2006). Using thematic analysis in psychology. <i>Qualitative Research in Psychology, 3</i>(2), 77-101. https://doi.org/10.1191/1478088706qp063oa</p>
     <p>Engku Hassan Ashari, E. H. M., Abdul Rahman, A., &amp; Yaakob, S. E. (2026). Islamic crowdfunding as a financing alternative for Malaysian entrepreneurs and its perceived acceptance. <i>Jurnal Pengurusan, 77</i>, 33-47. https://doi.org/10.17576/pengurusan-2026-77-3</p>
     <p>IFSB. (n.d.). <i>Islamic Financial Services Board</i>. https://www.ifsb.org/</p>
